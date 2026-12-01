@@ -1,9 +1,9 @@
 backend:
   name: github
-  repo: usuario/mi-repo
+  repo: GivanniOrobio/giorca7410/odontologia
   branch: main
 
-media_folder: "static/img"
+media_folder: "assets/img"
 public_folder: "/img"
 
 collections:
